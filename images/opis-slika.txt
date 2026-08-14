@@ -1,0 +1,4 @@
+Ovde će se nalaziti slike proizvoda, logo i promotivni materijali. 
+AI alati: DALL-E (za kreiranje konceptualnih slika proizvoda i promotivnog materijala).
+
+Softverski paketi i alati za ručnu obradu: Adobe Photoshop i Figma (za doradu, optimizaciju formata i dizajn logotipa).
