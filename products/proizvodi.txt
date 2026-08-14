@@ -1,0 +1,6 @@
+Kategorije: Hardver, Softver, Gejmerska oprema i namestaj
+
+Proizvodi:
+1. Hardver: Procesor, RAM memorija, maticna ploca, SSD disk, graficka kartica
+2. Softver: Operativni sistem, antivirus programi, program za video montazu, paket za obradu teksta, alat za dizajn
+3. Gejmerska oprema i namestaj: Gejmerski mis, mehanicka tastatura, gejmerska stolica, slusalice sa mikrofonom, radni sto
